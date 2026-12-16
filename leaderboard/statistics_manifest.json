@@ -15,8 +15,8 @@
     {
       "model": "Claude Fable 5.1",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/claude-fable-5-1/qiskit_humaneval_standard/results_20260910_090144.json",
-      "sha256": "d4e16f8f7de1ef4e08ee7bd5b10bf1605eeca26945cb4b46848bd47178206866"
+      "path": "data/results/claude-fable-5-1/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "a6102f6355e8abda27fc84e8cc29e05b156e4def5797c223fdc6939cd970e462"
     },
     {
       "model": "Claude Fable 5.1",
@@ -39,8 +39,8 @@
     {
       "model": "Claude Opus 4.6",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/claude-opus-4-6/qiskit_humaneval_standard/results_20260209_154603.json",
-      "sha256": "ad22793e8b633e951b87ceb23a7d2eba9fbd1a5f39d4a690cd6608b0638200c7"
+      "path": "data/results/claude-opus-4-6/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "827d052773031596c1d1746a6d89db93193b9cd3758f889afafcd051930a30c8"
     },
     {
       "model": "Claude Opus 4.6",
@@ -69,8 +69,8 @@
     {
       "model": "GPT-5",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/gpt-5/qiskit_humaneval_standard/results_20251217_020511.json",
-      "sha256": "5591be8af025940dcd8d245c4404b5b7baef6f9f6e071b0c5e7065bdabfa97c5"
+      "path": "data/results/gpt-5/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "e2ff4ca7a43d5a83504db77f5f7a1f27a5d86745dd9240b2310c4046f57c6d66"
     },
     {
       "model": "GPT-5",
@@ -99,8 +99,8 @@
     {
       "model": "GPT-6 Astra",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/gpt-6-astra/qiskit_humaneval_standard/results_20260922_192103.json",
-      "sha256": "fa6b890175bb3c95ce9e9040dd06e25582936511ebc01ca202db31c9544e83d4"
+      "path": "data/results/gpt-6-astra/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "e6de470352dcaaba881819893d6faf1942689d6ed4477ee2c33eca2ff40d0f86"
     },
     {
       "model": "GPT-6 Astra",
@@ -129,8 +129,8 @@
     {
       "model": "Gemini 3 Flash",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/gemini-3-flash-preview/qiskit_humaneval_standard/results_20260209_161757.json",
-      "sha256": "01835885415278ef9897dd64f3bd108abd6f21ee3b315acdaa870163c7c6e0a4"
+      "path": "data/results/gemini-3-flash-preview/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "bbc55492e81b7d9afddcfa664353a87928992700d4b2cb8ba4f82c14d72f70cc"
     },
     {
       "model": "Gemini 3 Flash",
@@ -159,8 +159,8 @@
     {
       "model": "Gemini 3.1 Pro Preview",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/gemini-3.1-pro-preview/qiskit_humaneval_standard/results_20260910_090149.json",
-      "sha256": "aa07640b0c867c75e44896adf0caa5520374e93bab6bf158fb95ae499c7227db"
+      "path": "data/results/gemini-3.1-pro-preview/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "27da7cfd73884b929073aa28637ad5ad77c1a12786d06f0c1efd7c15c916e84c"
     },
     {
       "model": "Gemini 3.1 Pro Preview",
@@ -189,8 +189,8 @@
     {
       "model": "Gemini 3.6 Flash",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/gemini-3.6-flash/qiskit_humaneval_standard/results_20260909_123801.json",
-      "sha256": "56e952aa0ba50cc106e6d584554269baedd880c416305ec4371637906f9dfaa1"
+      "path": "data/results/gemini-3.6-flash/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "4c600c1517ddddc949a4ef035af902b2ff5f8fef98cf31d977f069d218e82374"
     },
     {
       "model": "Gemini 3.6 Flash",
@@ -219,8 +219,8 @@
     {
       "model": "Gemma-3-4B-IT",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/google/gemma-3-4b-it/qiskit_humaneval_standard/results_20260114_130329.json",
-      "sha256": "c242333921ab88744b902a8a8ec114a6cbbcfa168b4613140733c3d37a0f8488"
+      "path": "data/results/google/gemma-3-4b-it/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "fbcd67406acaca76238bc6385b15efb1ec51ad3c27cb1ad34e2ef284e3d46f29"
     },
     {
       "model": "Gemma-3-4B-IT",
@@ -249,8 +249,8 @@
     {
       "model": "Granite-3.2-8B-Qiskit",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/qiskit/granite-8b-qiskit/qiskit_humaneval_standard/results_20251216_154711.json",
-      "sha256": "e3ddefe648c2d3f59c61c495b418f1a9a190bfbb3f6d9ab1a03cef37733f44f5"
+      "path": "data/results/qiskit/granite-8b-qiskit/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "66934432a4e713335fce3d8640e689d57e9e51c3234dbe624b7fb7f2f0e6e792"
     },
     {
       "model": "Granite-3.2-8B-Qiskit",
@@ -279,8 +279,8 @@
     {
       "model": "LLaMA-3.1-8B",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/meta-llama/Llama-3.1-8B/qiskit_humaneval_standard/results_20260106_174811.json",
-      "sha256": "2d9326be8f4e301fe4fb6a5a66a401166f0d3a3f61cdb8fd8a29eb8bfec73bc3"
+      "path": "data/results/meta-llama/Llama-3.1-8B/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "2c3c351c6b3df028cec8eb43cb137878ef2050e2919df727f14c4791b9c70d2e"
     },
     {
       "model": "LLaMA-3.1-8B",
@@ -309,8 +309,8 @@
     {
       "model": "Mistral-3.2-24B-Qiskit",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/mistral-small-3.2-24b-qiskit/qiskit_humaneval_standard/results_20260209_204020.json",
-      "sha256": "84b045cc52ae5b68e25652c46d953eac7c7ad4854df1a393d206549b47fcd8ac"
+      "path": "data/results/mistral-small-3.2-24b-qiskit/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "97019288c57a0b2ab090d56bc248f8ccbcaa008d16b30b624e56c161852f4310"
     },
     {
       "model": "Mistral-3.2-24B-Qiskit",
@@ -339,8 +339,8 @@
     {
       "model": "Mistral-7B-Instruct-v0.3",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/mistralai/Mistral-7B-Instruct-v0.3/qiskit_humaneval_standard/results_20260112_142813.json",
-      "sha256": "ee2f7b32444c301eb16fdc3d938faa21f6ef4433da64b0e35324131bc7e56278"
+      "path": "data/results/mistralai/Mistral-7B-Instruct-v0.3/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "f1d33b6c8ff4f5eb5055fec3d1b605955ab5179f366192dd79eeae36b1f81752"
     },
     {
       "model": "Mistral-7B-Instruct-v0.3",
@@ -369,8 +369,8 @@
     {
       "model": "Muse-Glimmer-30B",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/meta-models/Muse-Glimmer-30B/qiskit_humaneval_standard/results_20260921_091424.json",
-      "sha256": "9fe6f4de21789c44582836064f4ce7c41d948486950a3e9c7dec685834ba3838"
+      "path": "data/results/meta-models/Muse-Glimmer-30B/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "00b2ada2f3cdeebd9b5879ac35bc78b80c836714923429a5d037c35500a299f6"
     },
     {
       "model": "Muse-Glimmer-30B",
@@ -399,8 +399,8 @@
     {
       "model": "Quantum RAG",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/quantum-rag/qiskit_humaneval_standard/results_20260213_044107.json",
-      "sha256": "33c582c105f82a758ab6f31a024dc806d13e080f0de0a76ca39a5d78583d45f1"
+      "path": "data/results/quantum-rag/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "4dc82bd44b2409d543a1edc1e2b8e8d9fe1393acd59c00d54c5a2adb7e5f7bbf"
     },
     {
       "model": "Quantum RAG",
@@ -429,8 +429,8 @@
     {
       "model": "Qwen2.5-Coder-14B-Qiskit",
       "dataset": "QiskitHumanEval",
-      "path": "data/results/qwen2.5-coder-14b-qiskit/qiskit_humaneval_standard/results_20260212_131551.json",
-      "sha256": "2722003426692645facd8404168520842a46bbc1249bd77c50311f1680b31e43"
+      "path": "data/results/qwen2.5-coder-14b-qiskit/qiskit_humaneval_standard/results_20261216_161314.json",
+      "sha256": "7dcf927df597f452d38f448deb4e462f645308c61c21da2dd4778b6ef333f8fc"
     },
     {
       "model": "Qwen2.5-Coder-14B-Qiskit",

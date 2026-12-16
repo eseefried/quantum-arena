@@ -1,7 +1,7 @@
 {
   "benchmark": "qiskit_humaneval_standard",
-  "assistant": "mistralai/Mistral-7B-Instruct-v0.3",
-  "timestamp": "2026-01-12T14:28:13.523928",
+  "assistant": "qiskit/granite-8b-qiskit",
+  "timestamp": "2026-12-16T16:13:14.680790",
   "config": {
     "num_samples": 5,
     "temperature": 0.8
@@ -9,31 +9,31 @@
   "raw_task_results": {
     "qiskitHumanEval/0": [
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -43,26 +43,26 @@
       {
         "passed": false,
         "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
         "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
         "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -87,7 +87,7 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -107,58 +107,58 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/4": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -177,31 +177,37 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/6": [
       {
-        "passed": true,
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -209,52 +215,46 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/7": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -268,34 +268,8 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
         "runtime_error": false
-      }
-    ],
-    "qiskitHumanEval/9": [
+      },
       {
         "passed": true,
         "process_fidelity": null,
@@ -306,25 +280,51 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/9": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/10": [
@@ -338,13 +338,13 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -364,7 +364,7 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -375,20 +375,20 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/12": [
@@ -399,10 +399,36 @@
         "runtime_error": false
       },
       {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/13": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -414,45 +440,19 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/13": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/14": [
@@ -460,18 +460,44 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/15": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -485,38 +511,12 @@
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/15": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/16": [
@@ -529,130 +529,136 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/17": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/18": [
       {
         "passed": false,
         "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
         "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/19": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/20": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -661,61 +667,55 @@
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/21": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/22": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -727,52 +727,52 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/23": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/24": [
@@ -780,63 +780,63 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/25": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/26": [
@@ -867,8 +867,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/27": [
@@ -914,19 +914,19 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -939,64 +939,64 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/30": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/31": [
@@ -1004,37 +1004,43 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/32": [
       {
         "passed": false,
         "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
         "syntax_valid": false,
         "runtime_error": false
       },
@@ -1042,38 +1048,44 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/33": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -1081,50 +1093,38 @@
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
       }
     ],
     "qiskitHumanEval/34": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/35": [
@@ -1137,20 +1137,52 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/36": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -1159,61 +1191,29 @@
         "runtime_error": false
       }
     ],
-    "qiskitHumanEval/36": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
     "qiskitHumanEval/37": [
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -1227,64 +1227,64 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/39": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/40": [
@@ -1297,12 +1297,6 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
         "syntax_valid": false,
         "runtime_error": false
       },
@@ -1310,24 +1304,24 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/41": [
       {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -1336,10 +1330,10 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -1348,6 +1342,12 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       }
     ],
@@ -1355,14 +1355,14 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -1373,8 +1373,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -1388,16 +1388,10 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -1406,100 +1400,36 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/44": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/45": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/46": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -1508,6 +1438,76 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/45": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/46": [
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       }
     ],
@@ -1516,31 +1516,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/48": [
@@ -1548,30 +1548,30 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       }
     ],
@@ -1579,32 +1579,32 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/50": [
@@ -1612,39 +1612,7 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/51": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -1659,15 +1627,47 @@
         "runtime_error": true
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/51": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       }
     ],
@@ -1676,83 +1676,71 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/53": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/54": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -1763,40 +1751,52 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/55": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/56": [
@@ -1804,13 +1804,45 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/57": [
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": true,
@@ -1822,77 +1854,45 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/57": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/58": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/59": [
@@ -1900,31 +1900,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/60": [
@@ -1932,36 +1932,42 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/61": [
       {
-        "passed": true,
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -1974,12 +1980,6 @@
       },
       {
         "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -1995,35 +1995,15 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/63": [
       {
         "passed": false,
         "process_fidelity": null,
@@ -2034,56 +2014,76 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/63": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/64": [
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       }
     ],
@@ -2091,11 +2091,11 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -2104,50 +2104,50 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/66": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       }
     ],
@@ -2155,64 +2155,64 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/68": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/69": [
@@ -2225,8 +2225,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -2237,8 +2237,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -2251,32 +2251,32 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/71": [
@@ -2284,31 +2284,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/72": [
@@ -2316,31 +2316,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/73": [
@@ -2348,31 +2348,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/74": [
@@ -2385,12 +2385,6 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
         "syntax_valid": false,
         "runtime_error": false
       },
@@ -2398,13 +2392,19 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/75": [
@@ -2412,147 +2412,19 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/76": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/77": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/78": [
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      }
-    ],
-    "qiskitHumanEval/79": [
-      {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -2564,7 +2436,135 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/76": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/77": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": true
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/78": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": true
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/79": [
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/80": [
@@ -2572,31 +2572,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/81": [
@@ -2609,25 +2609,25 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": true
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       }
     ],
@@ -2636,70 +2636,76 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/83": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/84": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -2711,13 +2717,7 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -2731,40 +2731,40 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/86": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -2775,8 +2775,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -2787,16 +2787,22 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/87": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -2813,78 +2819,72 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/88": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/89": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
+        "runtime_error": true
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
+        "syntax_valid": true,
+        "runtime_error": true
       }
     ],
     "qiskitHumanEval/90": [
@@ -2892,7 +2892,7 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -2901,22 +2901,22 @@
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/91": [
@@ -2924,31 +2924,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/92": [
@@ -2985,9 +2985,9 @@
     ],
     "qiskitHumanEval/93": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -3017,34 +3017,34 @@
     ],
     "qiskitHumanEval/94": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/95": [
@@ -3057,57 +3057,57 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
       }
     ],
     "qiskitHumanEval/96": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       }
     ],
@@ -3122,7 +3122,7 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -3140,39 +3140,39 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/98": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/99": [
@@ -3180,39 +3180,71 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/100": [
       {
         "passed": false,
         "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": true
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/101": [
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": true,
@@ -3223,92 +3255,72 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/101": [
-      {
-        "passed": false,
-        "process_fidelity": null,
         "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/102": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/103": [
       {
         "passed": false,
         "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -3320,19 +3332,7 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/104": [
@@ -3340,12 +3340,12 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -3363,7 +3363,7 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       }
     ],
@@ -3371,46 +3371,40 @@
       {
         "passed": false,
         "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/106": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -3422,27 +3416,27 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/107": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": true,
@@ -3451,65 +3445,59 @@
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/108": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/109": [
       {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
         "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -3518,12 +3506,24 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
         "runtime_error": false
       }
     ],
@@ -3531,13 +3531,13 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
+        "syntax_valid": true,
+        "runtime_error": true
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -3549,18 +3549,24 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
+        "syntax_valid": true,
+        "runtime_error": true
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/111": [
       {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": false,
@@ -3570,25 +3576,19 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/112": [
@@ -3601,25 +3601,25 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
         "runtime_error": false
       }
     ],
@@ -3627,32 +3627,32 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/114": [
@@ -3663,22 +3663,22 @@
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -3689,34 +3689,34 @@
     ],
     "qiskitHumanEval/115": [
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/116": [
@@ -3724,12 +3724,6 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
         "runtime_error": false
       },
       {
@@ -3741,14 +3735,20 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/117": [
@@ -3773,8 +3773,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -3785,7 +3785,13 @@
     ],
     "qiskitHumanEval/118": [
       {
-        "passed": true,
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -3793,26 +3799,20 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/119": [
@@ -3823,25 +3823,25 @@
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -3851,11 +3851,17 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -3869,19 +3875,25 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/121": [
       {
-        "passed": true,
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -3893,19 +3905,7 @@
         "runtime_error": false
       },
       {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
         "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -3916,31 +3916,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/123": [
@@ -3948,25 +3948,25 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -3979,72 +3979,20 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/125": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      }
-    ],
-    "qiskitHumanEval/126": [
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4056,13 +4004,65 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/125": [
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/126": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4073,9 +4073,9 @@
     ],
     "qiskitHumanEval/127": [
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
@@ -4087,20 +4087,20 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/128": [
@@ -4113,8 +4113,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4125,8 +4125,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4139,26 +4139,26 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4177,58 +4177,58 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/131": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/132": [
@@ -4236,25 +4236,25 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4268,31 +4268,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/134": [
@@ -4300,31 +4300,31 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/135": [
@@ -4337,26 +4337,26 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/136": [
@@ -4364,54 +4364,42 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": false,
         "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/137": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
       },
       {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
@@ -4420,7 +4408,19 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/138": [
@@ -4428,63 +4428,63 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/139": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/140": [
@@ -4495,60 +4495,60 @@
         "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": true,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/141": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/142": [
@@ -4559,6 +4559,12 @@
         "runtime_error": false
       },
       {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
         "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
@@ -4568,51 +4574,45 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/143": [
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
-        "passed": false,
+        "passed": true,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/144": [
@@ -4620,19 +4620,39 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": true,
+        "runtime_error": false
+      }
+    ],
+    "qiskitHumanEval/145": [
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4645,37 +4665,17 @@
         "process_fidelity": null,
         "syntax_valid": true,
         "runtime_error": false
-      }
-    ],
-    "qiskitHumanEval/145": [
+      },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       },
       {
-        "passed": true,
+        "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": false
-      },
-      {
-        "passed": true,
-        "process_fidelity": null,
-        "syntax_valid": true,
+        "syntax_valid": false,
         "runtime_error": false
       }
     ],
@@ -4684,13 +4684,7 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4702,85 +4696,91 @@
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/147": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/148": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
+      },
+      {
+        "passed": false,
+        "process_fidelity": null,
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       },
       {
         "passed": false,
         "process_fidelity": null,
         "syntax_valid": true,
-        "runtime_error": true
-      },
-      {
-        "passed": false,
-        "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/149": [
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4791,8 +4791,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       },
       {
         "passed": false,
@@ -4803,8 +4803,8 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": true,
-        "runtime_error": true
+        "syntax_valid": false,
+        "runtime_error": false
       }
     ],
     "qiskitHumanEval/150": [
@@ -4829,41 +4829,41 @@
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
-        "runtime_error": false
+        "syntax_valid": true,
+        "runtime_error": true
       },
       {
         "passed": false,
         "process_fidelity": null,
-        "syntax_valid": false,
+        "syntax_valid": true,
         "runtime_error": false
       }
     ]
   },
   "pass_at_k": {
     "pass_at_k": {
-      "1": 0.09403973509933775,
-      "3": 0.17019867549668877,
-      "5": 0.2185430463576159
+      "1": 0.12450331125827815,
+      "3": 0.24039735099337747,
+      "5": 0.31125827814569534
     },
     "statistics": {
       "pass@1": {
-        "mean": 0.09403973509933775,
-        "std": 0.22293401395942763,
+        "mean": 0.12450331125827815,
+        "std": 0.2355680431832128,
         "min": 0.0,
         "max": 1.0,
         "median": 0.0
       },
       "pass@3": {
-        "mean": 0.17019867549668877,
-        "std": 0.3335132476467188,
+        "mean": 0.24039735099337747,
+        "std": 0.37135492170399126,
         "min": 0.0,
         "max": 1.0,
         "median": 0.0
       },
       "pass@5": {
-        "mean": 0.2185430463576159,
-        "std": 0.4132577685251045,
+        "mean": 0.31125827814569534,
+        "std": 0.46300816670062345,
         "min": 0.0,
         "max": 1.0,
         "median": 0.0
@@ -4871,9 +4871,9 @@
     },
     "per_task": {
       "qiskitHumanEval/0": {
-        "1": 1.0,
-        "3": 1.0,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/1": {
         "1": 0.0,
@@ -4886,24 +4886,24 @@
         "5": 0.0
       },
       "qiskitHumanEval/3": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
-      },
-      "qiskitHumanEval/4": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
-      },
-      "qiskitHumanEval/5": {
         "1": 0.19999999999999996,
         "3": 0.6,
         "5": 1.0
       },
-      "qiskitHumanEval/6": {
-        "1": 0.6,
-        "3": 1.0,
+      "qiskitHumanEval/4": {
+        "1": 0.19999999999999996,
+        "3": 0.6,
         "5": 1.0
+      },
+      "qiskitHumanEval/5": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
+      },
+      "qiskitHumanEval/6": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/7": {
         "1": 0.0,
@@ -4911,9 +4911,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/8": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/9": {
         "1": 0.19999999999999996,
@@ -4931,14 +4931,14 @@
         "5": 0.0
       },
       "qiskitHumanEval/12": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.4,
+        "3": 0.9,
+        "5": 1.0
       },
       "qiskitHumanEval/13": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.4,
+        "3": 0.9,
+        "5": 1.0
       },
       "qiskitHumanEval/14": {
         "1": 0.0,
@@ -4946,14 +4946,14 @@
         "5": 0.0
       },
       "qiskitHumanEval/15": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/16": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/17": {
         "1": 0.0,
@@ -4961,34 +4961,34 @@
         "5": 0.0
       },
       "qiskitHumanEval/18": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.4,
+        "3": 0.9,
+        "5": 1.0
       },
       "qiskitHumanEval/19": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.8,
+        "3": 1.0,
+        "5": 1.0
       },
       "qiskitHumanEval/20": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.8,
+        "3": 1.0,
+        "5": 1.0
       },
       "qiskitHumanEval/21": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.6,
+        "3": 1.0,
+        "5": 1.0
       },
       "qiskitHumanEval/22": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.6,
+        "3": 1.0,
+        "5": 1.0
       },
       "qiskitHumanEval/23": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/24": {
         "1": 0.0,
@@ -5051,9 +5051,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/36": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/37": {
         "1": 0.0,
@@ -5061,9 +5061,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/38": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/39": {
         "1": 0.0,
@@ -5076,9 +5076,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/41": {
-        "1": 0.6,
-        "3": 1.0,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/42": {
         "1": 0.0,
@@ -5086,9 +5086,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/43": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/44": {
         "1": 0.0,
@@ -5096,13 +5096,13 @@
         "5": 0.0
       },
       "qiskitHumanEval/45": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
-      },
-      "qiskitHumanEval/46": {
         "1": 0.19999999999999996,
         "3": 0.6,
+        "5": 1.0
+      },
+      "qiskitHumanEval/46": {
+        "1": 1.0,
+        "3": 1.0,
         "5": 1.0
       },
       "qiskitHumanEval/47": {
@@ -5111,9 +5111,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/48": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/49": {
         "1": 0.0,
@@ -5121,9 +5121,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/50": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/51": {
         "1": 0.0,
@@ -5151,14 +5151,14 @@
         "5": 0.0
       },
       "qiskitHumanEval/56": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
-      },
-      "qiskitHumanEval/57": {
         "1": 0.0,
         "3": 0.0,
         "5": 0.0
+      },
+      "qiskitHumanEval/57": {
+        "1": 0.8,
+        "3": 1.0,
+        "5": 1.0
       },
       "qiskitHumanEval/58": {
         "1": 0.0,
@@ -5176,14 +5176,14 @@
         "5": 0.0
       },
       "qiskitHumanEval/61": {
-        "1": 0.4,
-        "3": 0.9,
-        "5": 1.0
-      },
-      "qiskitHumanEval/62": {
         "1": 0.0,
         "3": 0.0,
         "5": 0.0
+      },
+      "qiskitHumanEval/62": {
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/63": {
         "1": 0.0,
@@ -5191,19 +5191,19 @@
         "5": 0.0
       },
       "qiskitHumanEval/64": {
-        "1": 1.0,
-        "3": 1.0,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/65": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/66": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/67": {
         "1": 0.0,
@@ -5231,9 +5231,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/72": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/73": {
         "1": 0.0,
@@ -5251,9 +5251,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/76": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/77": {
         "1": 0.0,
@@ -5261,19 +5261,19 @@
         "5": 0.0
       },
       "qiskitHumanEval/78": {
-        "1": 1.0,
-        "3": 1.0,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/79": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.4,
+        "3": 0.9,
+        "5": 1.0
       },
       "qiskitHumanEval/80": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/81": {
         "1": 0.0,
@@ -5296,9 +5296,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/85": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/86": {
         "1": 0.0,
@@ -5306,9 +5306,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/87": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/88": {
         "1": 0.0,
@@ -5316,14 +5316,14 @@
         "5": 0.0
       },
       "qiskitHumanEval/89": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.4,
+        "3": 0.9,
+        "5": 1.0
       },
       "qiskitHumanEval/90": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.4,
+        "3": 0.9,
+        "5": 1.0
       },
       "qiskitHumanEval/91": {
         "1": 0.0,
@@ -5336,14 +5336,14 @@
         "5": 0.0
       },
       "qiskitHumanEval/93": {
-        "1": 0.8,
+        "1": 1.0,
         "3": 1.0,
         "5": 1.0
       },
       "qiskitHumanEval/94": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.4,
+        "3": 0.9,
+        "5": 1.0
       },
       "qiskitHumanEval/95": {
         "1": 0.4,
@@ -5371,14 +5371,14 @@
         "5": 0.0
       },
       "qiskitHumanEval/100": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
-      },
-      "qiskitHumanEval/101": {
         "1": 0.0,
         "3": 0.0,
         "5": 0.0
+      },
+      "qiskitHumanEval/101": {
+        "1": 0.8,
+        "3": 1.0,
+        "5": 1.0
       },
       "qiskitHumanEval/102": {
         "1": 0.0,
@@ -5396,9 +5396,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/105": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/106": {
         "1": 0.0,
@@ -5406,54 +5406,54 @@
         "5": 0.0
       },
       "qiskitHumanEval/107": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
-      },
-      "qiskitHumanEval/108": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
-      },
-      "qiskitHumanEval/109": {
-        "1": 0.4,
-        "3": 0.9,
-        "5": 1.0
-      },
-      "qiskitHumanEval/110": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
-      },
-      "qiskitHumanEval/111": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
-      },
-      "qiskitHumanEval/112": {
-        "1": 0.8,
+        "1": 1.0,
         "3": 1.0,
         "5": 1.0
       },
-      "qiskitHumanEval/113": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
+      "qiskitHumanEval/108": {
+        "1": 0.6,
+        "3": 1.0,
         "5": 1.0
       },
-      "qiskitHumanEval/114": {
+      "qiskitHumanEval/109": {
         "1": 0.0,
         "3": 0.0,
         "5": 0.0
       },
-      "qiskitHumanEval/115": {
+      "qiskitHumanEval/110": {
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
+      },
+      "qiskitHumanEval/111": {
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
+      },
+      "qiskitHumanEval/112": {
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
+      },
+      "qiskitHumanEval/113": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
+      },
+      "qiskitHumanEval/114": {
         "1": 0.4,
         "3": 0.9,
         "5": 1.0
       },
+      "qiskitHumanEval/115": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
+      },
       "qiskitHumanEval/116": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/117": {
         "1": 0.19999999999999996,
@@ -5461,24 +5461,24 @@
         "5": 1.0
       },
       "qiskitHumanEval/118": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/119": {
-        "1": 0.8,
-        "3": 1.0,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/120": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/121": {
-        "1": 0.6,
-        "3": 1.0,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/122": {
         "1": 0.0,
@@ -5496,9 +5496,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/125": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.4,
+        "3": 0.9,
+        "5": 1.0
       },
       "qiskitHumanEval/126": {
         "1": 0.0,
@@ -5506,9 +5506,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/127": {
-        "1": 0.19999999999999996,
-        "3": 0.6,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/128": {
         "1": 0.0,
@@ -5556,9 +5556,9 @@
         "5": 0.0
       },
       "qiskitHumanEval/137": {
-        "1": 0.6,
-        "3": 1.0,
-        "5": 1.0
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0
       },
       "qiskitHumanEval/138": {
         "1": 0.0,
@@ -5566,14 +5566,14 @@
         "5": 0.0
       },
       "qiskitHumanEval/139": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.19999999999999996,
+        "3": 0.6,
+        "5": 1.0
       },
       "qiskitHumanEval/140": {
-        "1": 0.0,
-        "3": 0.0,
-        "5": 0.0
+        "1": 0.6,
+        "3": 1.0,
+        "5": 1.0
       },
       "qiskitHumanEval/141": {
         "1": 0.0,
@@ -5586,18 +5586,18 @@
         "5": 1.0
       },
       "qiskitHumanEval/143": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "qiskitHumanEval/144": {
         "1": 0.0,
         "3": 0.0,
         "5": 0.0
       },
-      "qiskitHumanEval/144": {
+      "qiskitHumanEval/145": {
         "1": 0.19999999999999996,
         "3": 0.6,
-        "5": 1.0
-      },
-      "qiskitHumanEval/145": {
-        "1": 1.0,
-        "3": 1.0,
         "5": 1.0
       },
       "qiskitHumanEval/146": {
@@ -5632,5 +5632,6 @@
     "statistics": {},
     "per_task": {},
     "num_evaluated": 0
-  }
+  },
+  "evaluation_note": "Corrected rescoring (2026-12-16): the Standard tests are now actually called (check(entry_point)); earlier Standard results only checked that the answer ran and defined the entry point. Same saved answers, no regeneration. Process fidelity not recomputed."
 }
